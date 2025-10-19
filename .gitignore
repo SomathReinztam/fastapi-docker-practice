@@ -1,0 +1,10 @@
+.txt
+.env
+z.txt
+z1.py
+z2.py
+z3.py
+
+.venv/
+__pycache__/
+.research/
